@@ -5,4 +5,4 @@ Here is a screenshot of our use case diagram:
 
 
 we used this online tool to create the use case diagram:
-[https://online.visual-paradigm.com/app/diagrams/](online use case diagram making tool)
+https://online.visual-paradigm.com/app/diagrams/
