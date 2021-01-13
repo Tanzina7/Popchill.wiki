@@ -21,8 +21,6 @@
 
 ## Actions
 
-* [This is the main list that we need]
-* for example,……. 
 1. Creating Trello board.
 2. Creating GitHub repository
 3. creating slack workspace
