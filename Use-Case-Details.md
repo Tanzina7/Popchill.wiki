@@ -104,6 +104,8 @@ User
 3. the personal information the user provided is invalid. thus they won't be able to create an account successfully.
 4. users are willing/able to pay and create an account successfully.
 5. users aren't willing/able to pay. thus they won't be able to create an account successfully.
+6. the payment information the user provided is invalid. thus they won't be able to create an account successfully.
+
 
 ## Exception:
 * Too many requests from users at a time which is not controllable for the server.
@@ -162,17 +164,35 @@ users/admins provided invalid username and/or password.
 
 
 
-
-
-
 # Title - 6:
 payment
 
 ## Actor: 
 User
 
+## Scenario:
+1. users are willing/able to pay and create an account successfully.
+2. users aren't willing/able to pay. thus they won't be able to create an account successfully.
+3. the payment information the user provided is invalid. thus they won't be able to create an account successfully.
+
+## Exception:
+* Too many requests from users at a time which is not controllable for the server.
+* User put invalid payment information.
+
+## Precondition:
+1. Users can read and write English.
+2. Users have electronic devices that support internet service.
+3. Users have internet access.
+4. users are willing/able to pay.
 
 
+## Postcondition:
+### * Successful: 
+Users are able to create an account successfully by doing the payment accordingly.
+### * Unsuccessful: 
+Users aren't able to create an account successfully by failing to do the payment accordingly.
+### * Exception: 
+user provided invalid payment information.
 
 
 # Title - 7:
@@ -180,5 +200,33 @@ user review
 
 ## Actor: 
 User
+
+## Scenario:
+1. users watched and liked our movies/TV series and left a positive review.
+2. users watched and disliked our movies/TV series and left a negative review.
+3. users watched but left without leaving a review.
+
+## Exception:
+* Too many requests from users at a time which is not controllable for the server.
+* User Input error.
+
+## Precondition:
+
+1. Users can read and write English.
+2. Users have electronic devices that support internet service.
+3. Users have internet access.
+4. user have knowledge on how to surf through a website where you can watch movies.
+5. users are willing to provide their personal information and sign up and/or log in.
+
+
+
+## Postcondition:
+### * Successful: 
+Users are able to leave a review successfully with being logged in.
+### * Unsuccessful: 
+Users aren't able to leave a review successfully because of not being logged in.
+### * Exception: 
+users provided invalid review.
+
 
  
