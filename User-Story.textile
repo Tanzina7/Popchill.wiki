@@ -2,6 +2,7 @@
 
 	**I want to** provide my personal information to the website.
         So that, I can create an account.
+
 	**Confirmation**
 •	The user will get some options to provide information.
 •	Information has to be given in the boxes.
@@ -11,6 +12,7 @@
 
 	**I want to** sign up with or without my social platform account.
 	**So that,** I can sign up without any hassle.
+
 	**Confirmation**
 •	User won’t need any Facebook account for signing up.
 •	User can sign up using Gmail.
@@ -20,6 +22,7 @@
 
 	**I want to** browse through the website.
 	**So that,** I can choose the movie or series that I want to watch.
+
 	**Confirmation**
 •	User can go through the movies or series by genre or category.
 •	User can go through the list of recent movies or series.
@@ -29,6 +32,7 @@
 
 	**I want to** have a search bar available on the website.
 	**So that,** I can easily find the movie or series that I want to watch.
+
 	**Confirmation**
 •	User can find the search field on the top of the website.
 •	Search will start when the user clicks submit after typing the name.
@@ -40,6 +44,7 @@
 
 	**I want to** make payment through both Bkash and bank.
 	**So that,** I can pay easily without any hassle.
+
 	**Confirmation**
 •	User can use any payment method which are available in Bangladesh.
 •	User can use international accounts for payment as well.
@@ -48,6 +53,7 @@
 
 	**I want to** see another user’s review and write review as well.
 	**So that,** I can get a clear idea about any movie or series.
+
 	**Confirmation**
 •	User can easily write reviews.
 •	User can see other user’s reviews of movie or series.
