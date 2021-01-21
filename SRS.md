@@ -167,40 +167,70 @@ to the following system requirements:
 # Chapter 3
 ## Requirements
 ## 3.1 Functional Requirements
-1. As a user, I want to edit my profile details. So, I can protect my privacy.
-Confirmation:
+**User Story**
+1. As a user
+
+I want to provide my personal information to the website.
+So that, I can create an account.
+
+Confirmation
 • The user will get some options to provide information.
-• Information has to be given in some boxes.
-• User can edit their information any time they want.
-2. As a movie lover, I would like to see a picture of my favorite movies and a short description of each
-one. So, I can easily understand.
-Confirmation:
-• After opening a movie, the user will be able to see the picture of that movie.
-• Here is a brief synopsis of each movie.
-• There is also a trailer for each movie.
-3. As a user, I want to sign up without my Facebook account. So, I don’t need any Facebook account.
-Confirmation:
-• User doesn’t need any Facebook id to sign up.
-• User can sign up only using email.
-• User can sign up with the user id given by the website.
-4. As a user, I want a search field is available on the top-bar. So, I easily get the movie that I want.
-Confirmation:
-• User can easily find the search field on the top-bar.
-• When the user clicks Submit, a quest is initiated.
-• The search language is English.
-Chapter 3: Requirements 7
-• The user can type no more than 150 letters.
-• It doesn’t support special symbols.
-5. As a user, I want bkash and a bank account both for payment. So, I can pay easily.
-Confirmation:
-• User can use any payment method which is available in Bangladesh.
-• User can use international accounts for payments.
-6. As a user, I want reviews of another user. So, I get an idea of any movie.
-Confirmation:
-• User can easily give reviews.
-• User can see other user’s reviews of any movie.
-• User can recommend similar genre movies.
-• User can rate any movies they watch.
+• Information has to be given in the boxes.
+• User can edit their information at any time they want.
+
+2. As a user
+
+I want to sign up with or without my social platform account.
+So that, I can sign up without any hassle.
+
+Confirmation
+• User won’t need any Facebook account for signing up.
+• User can sign up using Gmail.
+• User can sign up using user id given by the website.
+
+3. As a user
+
+I want to browse through the website.
+So that, I can choose the movie or series that I want to watch.
+
+Confirmation
+• User can go through the movies or series by genre or category.
+• User can go through the list of recent movies or series.
+• User can choose any movie or series from the website to enjoy.
+
+4. As a user
+
+I want to have a search bar available on the website.
+So that, I can easily find the movie or series that I want to watch.
+
+Confirmation
+• User can find the search field on the top of the website.
+• Search will start when the user clicks submit after typing the name.
+• Search language is English.
+• User can type no more than 200 symbols.
+• The website doesn’t support special symbols.
+
+5. As a user
+
+I want to make payment through both Bkash and bank.
+So that, I can pay easily without any hassle.
+
+Confirmation
+• User can use any payment method which are available in Bangladesh.
+• User can use international accounts for payment as well.
+
+6. As a user
+
+I want to see another user’s review and write review as well.
+So that, I can get a clear idea about any movie or series.
+
+Confirmation
+• User can easily write reviews.
+• User can see other user’s reviews of movie or series.
+• User can recommend any movies or series of similar genre.
+• User can rate any movies or series.
+
+
 ## 3.2 Non Functional Requirements
 ### 3.2.1 Performance
 The system must be interactive, with fewer delays involved. So in every action-response of the system, there
