@@ -167,64 +167,64 @@ to the following system requirements:
 # Chapter 3
 ## Requirements
 ## 3.1 Functional Requirements
-**User Story**
-1. As a user
+## User Story
+**1. As a user**
 
-I want to provide my personal information to the website.
+**I want to** provide my personal information to the website.
 So that, I can create an account.
 
-Confirmation
+**Confirmation**
 • The user will get some options to provide information.
 • Information has to be given in the boxes.
 • User can edit their information at any time they want.
 
-2. As a user
+**2. As a user**
 
-I want to sign up with or without my social platform account.
+**I want to** sign up with or without my social platform account.
 So that, I can sign up without any hassle.
 
-Confirmation
+**Confirmation**
 • User won’t need any Facebook account for signing up.
 • User can sign up using Gmail.
 • User can sign up using user id given by the website.
 
-3. As a user
+**3. As a user**
 
-I want to browse through the website.
+**I want to** browse through the website.
 So that, I can choose the movie or series that I want to watch.
 
-Confirmation
+**Confirmation**
 • User can go through the movies or series by genre or category.
 • User can go through the list of recent movies or series.
 • User can choose any movie or series from the website to enjoy.
 
-4. As a user
+**4. As a user**
 
-I want to have a search bar available on the website.
+**I want to** have a search bar available on the website.
 So that, I can easily find the movie or series that I want to watch.
 
-Confirmation
+**Confirmation**
 • User can find the search field on the top of the website.
 • Search will start when the user clicks submit after typing the name.
 • Search language is English.
 • User can type no more than 200 symbols.
 • The website doesn’t support special symbols.
 
-5. As a user
+**5. As a user**
 
-I want to make payment through both Bkash and bank.
+**I want to** make payment through both Bkash and bank.
 So that, I can pay easily without any hassle.
 
-Confirmation
+**Confirmation**
 • User can use any payment method which are available in Bangladesh.
 • User can use international accounts for payment as well.
 
-6. As a user
+**6. As a user**
 
-I want to see another user’s review and write review as well.
+**I want to** see another user’s review and write review as well.
 So that, I can get a clear idea about any movie or series.
 
-Confirmation
+**Confirmation**
 • User can easily write reviews.
 • User can see other user’s reviews of movie or series.
 • User can recommend any movies or series of similar genre.
