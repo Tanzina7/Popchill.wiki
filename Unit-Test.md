@@ -77,4 +77,66 @@ Then, we use a number of it functions to create the individual tests – each it
 
 
 
-## 
+#  Unit Testing
+
+We have used Mocha alongside Chai for our testing endeavors.
+Mocha is a JavaScript test framework for Node.js programs, featuring browser support, asynchronous testing, test coverage reports, and use of any assertion library. But here we used Chai as our assertion library
+
+In Mocha we group tests using the “describe” function and define tests using the “it” function. These two functions can be used to make our test suite complete, maintainable, and expressive in the following ways.
+
+* Structure our test suite: we can organize tests into nested groups that reflect the structure of our implementation code.
+* Provide informative messages: we can define our tests using human-readable strings.
+
+const assert = require('assert');
+
+describe('+', () => 
+{
+  it('returns the value read from DB', () => 
+{
+    
+assert.ok(firebase.database.ref((/user/username) === Name);
+  });
+});
+
+Here, we are checking whether the read from DB is returning the true value or not.
+
+## What is Test Suit:
+
+A collection of tests for a web application is called a test suite. Here, we ran a test suite with “npm test” in the terminal. In that case the test suite contained all tests for the application.
+
+Test code is included with and structured similarly to implementation code. Often times changes to test code are associated with changes to implementation code and vice versa. Both are easier to maintain when they are stored in the same place.
+
+
+## Our Test Suit: 
+Chai is a Test Driven Development (TDD) assertion library for node and the browser that can be delightfully paired with any javascript testing framework. It provides functions and methods that help us compare the output of a certain test with its expected value.
+
+## Usage
+
+ Import assert from Chai 
+ Files must be inside test.js
+ Run  `npm start` in the terminal.
+
+
+## Testing these methods:
+Here, we tested 5 different method/feature:
+
+* Reload the Index page. Expect the webpage to be visible and the search form to be empty.
+
+* Type a name and click "Place Search". Expect "Deliver to:" to display the submitted name. 
+
+*  Select a Movie type and place the search. Expect "GOT" to display the selected type.
+
+* Check some fillings. Expect "Series" to display your selection.
+
+* Choose a stack size. Expect "Movie Count:" to display the number equivalent to the stack size, e.g. "Double" is "2".
+
+## Testing Class:
+
+
+const {assert} = require('chai');
+
+describe('User visits index', () => {
+  describe('to search an movie', () => {
+
+
+
