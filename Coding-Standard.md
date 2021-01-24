@@ -19,7 +19,7 @@ here, "preacher_of_sock_changing" is a variable name in javascript language.
 
 
 ## Constants Name:
-In the case of a constant naming, all the letters in upper case. in the case of multiple words for a constant name, each word is separated by an underscore.
+In the case of a constant naming, we will follow "snake casing" for the naming of variables. in snakecase,  all the letters in lower case. in the case of multiple words for a constant name, each word is separated by an underscore.
 
 ### example:
 const CONTENT_LENGTH = end - start + 1;
