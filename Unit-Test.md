@@ -87,16 +87,6 @@ In Mocha we group tests using the “describe” function and define tests using
 * Structure our test suite: we can organize tests into nested groups that reflect the structure of our implementation code.
 * Provide informative messages: we can define our tests using human-readable strings.
 
-const assert = require('assert');
-
-describe('+', () => 
-{
-  it('returns the value read from DB', () => 
-{
-    
-assert.ok(firebase.database.ref((/user/username) === Name);
-  });
-});
 
 Here, we are checking whether the read from DB is returning the true value or not.
 
@@ -105,5 +95,93 @@ Here, we are checking whether the read from DB is returning the true value or no
 A collection of tests for a web application is called a test suite. Here, we ran a test suite with “npm test” in the terminal. In that case the test suite contained all tests for the application.
 
 Test code is included with and structured similarly to implementation code. Often times changes to test code are associated with changes to implementation code and vice versa. Both are easier to maintain when they are stored in the same place.
+
+
+
+## how to start unit testing?
+
+We will start by creating an empty directory.
+
+`$ mkdir converter`
+`$ cd converter`
+
+Node’s official package manager — npm — will help us set up an empty project. Npm’s init command-line option will launch a wizard, which creates a package.json for our project.
+
+For the purpose of this tutorial, answer its questions as follows:
+
+For the purpose of this tutorial, answer its questions as follows:
+
+For the purpose of this tutorial, answer its questions as follows:
+
+`$ npm init`
+
+`{`
+  `"name": "converter",`
+  `"version": "0.0.0",`
+  `"description": "",`
+  `"main": "index.js",`
+  `"scripts": {`
+    `"test": "echo \"Error: no test specified\" && exit 1"`
+  `},`
+  `"author": "",`
+  `"license": "ISC"`
+`}`
+
+Our project’s structure will contain an app directory that with the main code, and a test directory with the Mocha test files:
+
+`$ mkdir app`
+`$ mkdir test`
+
+Next, we will install our testing framework, and an expectation library called Chai that serves as a nice replacement for Node’s standard assert function.
+
+`$ npm install --save mocha chai`
+
+Note that we are using the --save option to automatically save these dependencies in our package.json file.
+
+During the server testing phase, we will need a way to send HTTP requests. Request is an excellent choice. Install it as follows:
+
+`$ npm install --save request`
+
+Finally, we will also need the Express package that defines a simple DSL (domain-specific language) for routing and handling incoming HTTP requests:
+
+`$ npm install --save express`
+
+At this point, we are finished with the bootstrap process. However, we will configure one more thing to make running the test suite easier. We will set up the test command inside the package.json file, in order to run our tests simply by executing npm test from the command line.
+
+The following command is used to invoke the Mocha binary installed locally in the ./node_modules directory:
+
+`$ npx mocha --reporter spec`
+
+Note that we have many different report formats to choose from. You can explore other reporters on Mocha’s official website.
+
+Next, we will update the test command in package.json to contain the above command. That file should now look like this:
+
+`{`
+  `"name": "converter",`
+  `"version": "0.0.0",`
+  `"description": "",`
+  `"main": "index.js",`
+  `"scripts": {`
+    `"test": "mocha --reporter spec"`
+  `},`
+  `"author": "",`
+  `"license": "ISC"`
+`}`
+
+
+
+# Our Project's Unit Testing:
+
+`const assert = require('assert');`
+
+`describe('+', () => {`
+  `it('returns the value read from DB', () => {`
+    
+`assert.ok(firebase.database.ref((/user/username) === Name);`
+  `});`
+`});`
+
+Here, we are checking whether the read from DB is returning the true value or not.
+* the test was positive for the reading "username" from the database.
 
 
