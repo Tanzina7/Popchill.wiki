@@ -21,20 +21,15 @@ here, "preacher_of_sock_changing" is a variable name in javascript language.
 ## Constants Name:
 In the case of a constant naming, we will follow "snake casing" for the naming of variables. in snakecase,  all the letters in lower case. in the case of multiple words for a constant name, each word is separated by an underscore.
 
-### example:
-const CONTENT_LENGTH = end - start + 1;
 
-here, "CONTENT_LENGTH" is a constant name.
 
 ## Class & Method/Function Name:
 
-for the naming of any class or method, we will use "Pascal casing". in Pascal casing, the first letter is in upper case and the rest of the letters are in lower case. in the case of multiple words for a name, each word's first letter is in upper case and the rest of the letter is in lower case.
+for the naming of any class or method, we will use "Camel casing".  in Camel casing, the very first letter is in lower case and the rest of the letters are in lower case. in the case of multiple words for a name, each word's first letter is in upper case and the rest of the letter is in lower case.
 
 ### example:
 
-![image](https://user-images.githubusercontent.com/74105917/104498487-f2026300-5605-11eb-868b-e31de6f13c86.png)
-
-here, "MyClassName" is a class name and "PrintName" is a function name.
+ "myClassName" is a class name and "printName" is a function name in camel casing.
 
 
 
